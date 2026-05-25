@@ -1,0 +1,13 @@
+resource_id,title,topic,type,difficulty,rating
+1,Binary Trees Basics,Trees,Video,Easy,4.5
+2,Advanced Trees,Trees,PDF,Medium,4.3
+3,Binary Search Trees,Trees,Video,Medium,4.8
+4,SQL Joins Tutorial,SQL,Video,Easy,4.4
+5,Advanced SQL Queries,SQL,PDF,Hard,4.7
+6,Stack MCQs,Stack,Practice,Easy,4.7
+7,Stack Notes,Stack,PDF,Easy,4.2
+8,Graph Algorithms,Graphs,Video,Hard,4.6
+9,Graph Theory Notes,Graphs,PDF,Medium,4.3
+10,Linked List Basics,LinkedList,Video,Easy,4.5
+11,Linked List Notes,LinkedList,PDF,Easy,4.1
+12,Queue Practice Questions,Queue,Practice,Easy,4.4
